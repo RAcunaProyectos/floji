@@ -1,0 +1,8 @@
+#MainMenu, header, footer, [data-testid="stHeader"], [data-testid="stToolbar"],
+[data-testid="stDecoration"], [data-testid="stStatusWidget"] {display:none !important;}
+html, body, .stApp, [data-testid="stAppViewContainer"], [data-testid="stMain"] {
+  background:#0f0a1f !important; overflow:hidden !important; margin:0 !important; padding:0 !important;}
+.block-container, [data-testid="stMainBlockContainer"] {padding:0 !important; max-width:100% !important;}
+[data-testid="stVerticalBlock"] {gap:0 !important;}
+iframe {position:fixed !important; top:0; left:0; width:100vw !important; height:100vh !important;
+        height:100dvh !important; border:0 !important; z-index:1000;}
